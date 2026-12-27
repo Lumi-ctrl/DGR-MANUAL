@@ -1,4 +1,4 @@
-# Drunken Goddess Reflux Archipelago (MANUAL)
+# Drunken Goddess Reflux Archipelago (MANUAL) (v0.2)
 <img width="475" height="509" alt="Screenshot 2026-12-26 124959" src="https://github.com/user-attachments/assets/26bc9667-5ee8-4d59-a5a3-d31f4889c968" />
 
 # Current checks that exist:
@@ -10,6 +10,10 @@
 * Making a proper configuration so certain checks can be disabled instead of them all being enabled.
 * Fix the filler
 * Add deathlink
+
+# My plans regarding this github page:
+* Make a proper readme.md again
+* Actually use the release feature instead of replacing the game file everytime
 
 
 # Please bring any suggestions or issues to my thread in the ***MANUAL ARCHIPELAGO*** server:
