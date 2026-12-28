@@ -1,6 +1,11 @@
 # Drunken Goddess Reflux Archipelago (MANUAL) (v0.2.1)
 <img width="475" height="509" alt="Screenshot 2026-12-26 124959" src="https://github.com/user-attachments/assets/26bc9667-5ee8-4d59-a5a3-d31f4889c968" />
 
+# Description:
+(write later)
+# Deathlink:
+* How to handle deathlink in this game: Due to the fact its hard to intentionally die sometimes (due to rng) please return to main menu and then load the game again (do not start new game unless you wish to handle deathlink this way. Up to you.) Then go back to fighting Femme!
+
 # Current checks that exist:
 * All souls
 * Every achievement (EXCEPT the one for entering 99 showdowns in hell, because it is unobtainable before goaling on a fresh file)
